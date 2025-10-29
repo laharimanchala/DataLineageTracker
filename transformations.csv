@@ -1,0 +1,8 @@
+From,To,Logic
+Customer_Data,Cleaned_Data,Cleaning
+Sales_Data,Sales_Summary,Summarization
+Product_Info,Aggregated_Report,Join
+Region_Data,Merged_Report,Merge
+Merged_Report,Aggregated_Report,Aggregation
+Cleaned_Data,Aggregated_Report,Aggregation
+Aggregated_Report,Dashboard_View,Visualization

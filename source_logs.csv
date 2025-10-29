@@ -1,0 +1,6 @@
+name,format,size_MB
+Customer_Data,CSV,25
+Sales_Data,XLSX,18
+Product_Info,JSON,12
+Region_Data,CSV,7
+Feedback_Data,TXT,4

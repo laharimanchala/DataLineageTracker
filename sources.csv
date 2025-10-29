@@ -1,0 +1,6 @@
+Source,Type,Owner
+Customer_Data,CSV,Team A
+Sales_Data,CSV,Team B
+Product_Info,DB Table,DB Admin
+Region_Data,Excel,Analyst
+Merged_Report,CSV,ETL Team

@@ -1,0 +1,37 @@
+[
+    {
+        "source": "Customer_Data",
+        "target": "Cleaned_Data",
+        "operation": "remove_nulls"
+    },
+    {
+        "source": "Cleaned_Data",
+        "target": "Aggregated_Report",
+        "operation": "group_by_region"
+    },
+    {
+        "source": "Aggregated_Report",
+        "target": "Dashboard_View",
+        "operation": "visualize"
+    },
+    {
+        "source": "Sales_Data",
+        "target": "Sales_Summary",
+        "operation": "aggregate"
+    },
+    {
+        "source": "Product_Info",
+        "target": "Merged_Report",
+        "operation": "join"
+    },
+    {
+        "source": "Region_Data",
+        "target": "Merged_Report",
+        "operation": "join"
+    },
+    {
+        "source": "Merged_Report",
+        "target": "Dashboard_View",
+        "operation": "visualize"
+    }
+]
